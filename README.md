@@ -5,7 +5,7 @@ Differential privacy, applied cryptography, verifiable computation. 6 peer-revie
 ## Selected work
 
 - **[dp-diabetes-prediction](https://github.com/sha256rma/dp-diabetes-prediction)** Differentially private learning on imbalanced clinical data: DP-SGD, an 810-configuration grid, and stability analysis over 100 runs per configuration.
-- **[zk_rollup](https://github.com/sha256rma/zk_rollup)** ZK-rollup circuits in Circom, with SnarkJS proof generation and zkutil verification.
+- **[zkvm-gpu-lab](https://github.com/sha256rma/zkvm-gpu-lab)** RISC Zero proving and on-chain EVM verification of a satellite least-squares integrity check, with every published number backed by a committed JSON record.
 - **[voting_machine](https://github.com/sha256rma/voting_machine)** Voting machine prototype in Rust with embedded backdoors, built for red-team analysis of election integrity controls.
 - **[ownft_v2](https://github.com/sha256rma/ownft_v2)** Self-hostable IPFS-backed data availability for NFTs, with a hardware wallet component. ETHGlobal NFTHACK 2021.
 
