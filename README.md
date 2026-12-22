@@ -1,6 +1,3 @@
-# Kartikeya Sharma
-
-I work on verifiable inference for AI models: how a buyer can tell which model a provider actually served, and what proofs and outside audits can and can't show.
 ## Selected work
 
 - **[w-tvc-protocol](https://github.com/sha256rma/w-tvc-protocol)** Rust library and CLI that lets anyone verify an auditor's work through BIP-340 signatures, Merkle commitments and OpenTimestamps. Honorable mention, BOSS Battle Hackathon (98 projects).
