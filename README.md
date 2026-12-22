@@ -8,7 +8,6 @@
 
 ## Writing
 
-- [A system overview for near-term proof of inference for Bitcoin](https://delvingbitcoin.org/t/a-system-overview-for-near-term-proof-of-inference-for-bitcoin/3480) (Delving Bitcoin, Dec 2026), posted for public red-teaming.
 - [What Your Zero Knowledge Proof Does Not Prove](https://sha512rma.eth.limo/blog/zk-serialization-boundary), a valid RISC Zero proof rejected on chain for seven weeks over byte order.
 - [Your Spot Check Cannot See the Fault You Are Paid to Catch](https://sha512rma.eth.limo/blog/fiat-shamir-coverage-gap), a Fiat-Shamir spot check, proved in a zkVM, that a prover passes by corrupting only the outputs it isn't audited on.
 - [How SMOTE Quietly Cancels Your Differential Privacy](https://sha512rma.eth.limo/blog/smote-cancels-differential-privacy)
