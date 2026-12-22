@@ -19,4 +19,4 @@ I work on verifiable inference for AI models: how a buyer can tell which model a
 
 ## Links
 
-[Website](https://sha512rma.eth.limo) · [CV (PDF)](https://sha512rma.eth.limo/cv/CV_Kartikeya_Sharma.pdf) · [Google Scholar](https://scholar.google.com/citations?user=Lei9wgwAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/kartikeya-sharma04/)
+[Website](https://sha512rma.eth.limo) · [Google Scholar](https://scholar.google.com/citations?user=Lei9wgwAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/kartikeya-sharma04/)
